@@ -151,3 +151,6 @@ SOURCE BASELINE
   MAPLE_SEGREGATED_CA_V1_Production_Modular.zip
   File and folder paths verified against the archive contents.
   CMD execution was not tested on Windows in this environment.
+
+last pang build
+node "Admin File\dev-tools\build.cjs"
